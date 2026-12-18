@@ -1,6 +1,6 @@
 # MuseumLangID | Language identification
 
-[View notebook](museum_language_id.ipynb) · [Open in Colab](https://colab.research.google.com/github/malleo98/museum-language-identification/blob/main/museum_language_id.ipynb)
+[View notebook](museum_language_id.ipynb) · [Open in Colab](https://colab.research.google.com/github/matteocasella98/museum-language-identification/blob/main/museum_language_id.ipynb)
 
 Classify museum descriptions as Italian, English or German. A multinomial Naive Bayes baseline correctly classified **59 of 59** held-out descriptions. A random forest missed three English texts.
 
